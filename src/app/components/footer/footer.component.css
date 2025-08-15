@@ -1,0 +1,29 @@
+
+.bgblue{
+  background-color: rgb(11, 0, 53);
+}
+.h-2 {
+  height: 8px; /* خط رفيع جدًا */
+}
+
+.rainbow-bg {
+  background: linear-gradient(
+    90deg,
+    rgb(255, 0, 128),
+    rgb(0, 204, 255),
+    rgb(0, 255, 128),
+    rgb(255, 255, 0),
+    rgb(15, 74, 157),
+    rgb(179, 0, 255),
+    rgb(255, 0, 128)
+  );
+  background-size: 400% 400%;
+  animation: smoothColors 6s ease infinite;
+}
+
+@keyframes smoothColors {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+

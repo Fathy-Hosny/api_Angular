@@ -1,0 +1,56 @@
+<section class="text-center align-content-center h11 bgbluedark">
+  <h1 class="fw-semibold text-capitalize mt-10 mb-5 rainbow-font3">Trending movies</h1>
+   <p class="fw-semibold fs-1 text-capitalize my-4 rainbow-font4 text-start fst-italic">Our Movies
+We offer a wide selection of movies to suit all tastes and moods.
+Each film is carefully chosen to ensure an enjoyable and unforgettable experience.
+From the latest blockbusters to timeless classics, we have it all.
+Our collection combines captivating stories with stunning visuals.
+We provide movies for individuals, families, and groups of friends.
+Every title is chosen with attention to detail and audience enjoyment.
+Our library includes safe and family-friendly options as well.
+You can enjoy films in different languages and genres.
+Discover our movie collection today and find your next favorite.</p>
+  <div class="container mb-5">
+    <div class="row g-4">
+@for (movie of MoviesList; track movie.id) {
+  <div class="col-sm-6 col-md-4 col-lg-3 d-flex">
+    <div class="card bgcard">
+      <img
+        class="card-img-top movie-img"
+        [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path"
+        alt="{{ movie.title || movie.name }}"
+      />
+      <div class="card-body d-flex flex-column">
+        @if (movie.title) {
+               <h5 class="card-title">Title: {{ (movie.title) }}</h5>
+        }@else {
+ <h5 class="card-title">Name: {{ ( movie.name) }}</h5>
+        }
+       
+        <p class="card-text flex-grow-1">
+          {{ movie.overview.split(" ", 20).join() }}
+        </p>
+        <button class="btn btn-danger mt-auto">Watch Now</button>
+      </div>
+    </div>
+  </div>
+}
+
+    </div>
+  </div>
+
+ 
+    <h2 #el class="fw-semibold text-capitalize mt-10 mb-5 rainbow-font3">Top 4 movies</h2>
+
+  @defer (on viewport(el)) {
+  <app-recommendation2></app-recommendation2>
+  } @placeholder {
+  <div class="text-center my-5">
+    <i class="fa-solid fa-spinner fa-spin fs-1 text-white"></i>
+  </div>
+  } @loading (minimum 1.5s) {
+  <div class="text-center my-5">
+    <i class="fa-solid fa-spinner fa-spin fs-1 text-white"></i>
+  </div>
+  }
+</section>

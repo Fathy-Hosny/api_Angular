@@ -1,0 +1,97 @@
+.h11{
+    height: auto;
+
+}
+
+
+@media (max-width: 600px) {
+  .mt-10 {
+    margin-top: 10% !important;
+  }
+}
+
+
+
+.bgbluedark{
+    background-color: rgb(13, 1, 77);
+
+}
+.bgcard{
+     box-shadow: 6px 5px 8px 8px  rgb(79, 1, 57);
+    
+
+}
+.product-img {
+  height: 150px; 
+  object-fit: contain;
+  padding: 10px;
+  background-color: #f8f9fa;
+}
+
+
+.rainbow-font3{
+
+     position: relative;
+  display: inline-block;
+  padding: 0 20px;
+
+  background: linear-gradient(
+    90deg,
+  rgb(107, 1, 1),
+    rgb(2, 255, 251),
+     
+    rgb(3, 114, 34),
+    rgb(215, 173, 3),
+     rgb(199, 4, 105),
+       rgb(107, 1, 1)
+
+
+  );
+  background-size: 200% 200%;
+  animation: moveGradient 4s linear infinite ;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes moveGradient {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+
+.rainbow-font3::before,
+.rainbow-font3::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 100%;  
+  height: 7%;   
+  background-color: #590595; 
+  background: linear-gradient(90deg, rgb(107, 1, 1),
+    rgb(2, 255, 251),
+     
+    rgb(3, 114, 34),
+    rgb(215, 173, 3),
+     rgb(199, 4, 105),
+       rgb(107, 1, 1));
+  background-size: 400% 400%;
+  animation: rainbowMove 4s linear infinite;
+}
+
+.rainbow-font3::before {
+  right:100% ;
+}
+
+.rainbow-font3::after {
+left: 100%;
+}
+
+
+@keyframes rainbowMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+

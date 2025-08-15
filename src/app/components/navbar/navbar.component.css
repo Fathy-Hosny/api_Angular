@@ -1,0 +1,173 @@
+.fs-10 {
+  font-size: 200%;
+}
+.fs-7{
+  font-size: 180%;
+
+}
+
+.nn {
+
+  border-radius:  20px;
+
+  transition: 0.7s;
+}
+.nn:hover{
+  background-color: rgb(13, 136, 174);
+
+}
+.nn1 {
+
+background-color: rgb(13, 136, 174);
+border-radius:  20px;
+
+
+}
+
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+
+    padding: 16px;
+
+  }
+
+.nn {
+
+
+margin-bottom: 5%;
+
+  display: inline-block;
+  padding: 5px 10px;
+}
+
+}
+
+.navbar {
+background-color: rgba(17, 0, 35, 0.844) !important;
+ box-shadow: 0 6px 8px  rgb(99, 4, 199);
+}
+
+
+
+.rainbow-font{
+  background: linear-gradient(
+    90deg,
+    rgb(0, 255, 128),
+    rgb(0, 128, 255),
+    rgb(0, 255, 128),
+    rgb(0, 128, 255),
+    rgb(0, 255, 128)
+
+
+  );
+  background-size: 200% 200%;
+  animation: moveGradient 3s linear infinite ;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes moveGradient {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+.rainbow-font1{
+  background: linear-gradient(90deg, #ff0000, #01d7f8,#05d00f);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+.rainbow-font1:hover{
+  background: linear-gradient(
+    90deg,
+  rgb(99, 4, 199),
+    rgb(238, 1, 255),
+     
+    rgb(3, 215, 190),
+    rgb(215, 173, 3),
+     rgb(99, 4, 199)
+
+
+  );
+  background-size: 200% 200%;
+  animation: moveGradient 3s linear infinite ;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes moveGradient {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+.rainbow-font2{
+  background: linear-gradient(
+    90deg,
+  rgb(99, 4, 199),
+    rgb(238, 1, 255),
+     
+    rgb(3, 215, 190),
+    rgb(215, 173, 3),
+     rgb(99, 4, 199)
+
+
+  );
+  background-size: 200% 200%;
+  animation: moveGradient 3s linear infinite ;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes moveGradient {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+
+.form-cont:focus {
+  outline: none;
+  border: 4px solid rgba(47, 0, 255, 0.8);
+  box-shadow: 0 0 6px 4px rgba(47, 0, 255, 0.8); 
+}
+
+ .form-cont{
+ border: 4px solid rgba(19, 1, 98, 0.8);
+
+ }
+
+ .btn-blue{
+    background-color: rgb(13, 0, 116);
+    color: #ffffff;
+    transition: all 0.7s;
+ }
+
+ .btn-blue:hover{
+    background-color: rgb(30, 0, 255);
+
+ }
+
+
+ .spin {
+  display: inline-block;
+  animation: spinPause 2s linear infinite;
+  font-size: 200% !important
+}
+
+@keyframes spinPause {
+  0% {
+    transform: rotate(0deg);
+  }
+  50% { 
+    transform: rotate(360deg);
+  }
+  100% { 
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,64 @@
+.h11{
+    height: auto;
+
+}
+
+
+@media (max-width: 600px) {
+  .mt-10 {
+    margin-top: 10% !important;
+  }
+}
+
+.mt-10{
+    margin-top: 8%;
+}
+
+.bgbluedark{
+    background-color: rgb(13, 1, 77);
+
+}
+.bgcard{
+     box-shadow: 6px 5px 8px 8px  rgb(79, 1, 57);
+    
+
+}
+.movie-img{
+cursor: pointer;
+}
+
+.rainbow-font4{
+
+     position: relative;
+  display: inline-block;
+  padding: 0 20px;
+
+  background: linear-gradient(
+    90deg,
+  rgb(107, 1, 1),
+    rgb(2, 255, 251),
+     
+    rgb(3, 114, 34),
+    rgb(215, 173, 3),
+     rgb(199, 4, 105),
+       rgb(107, 1, 1)
+
+
+  );
+  background-size: 200% 200%;
+  animation: moveGradient 4s linear infinite ;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+
+@keyframes moveGradient {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+
+
+

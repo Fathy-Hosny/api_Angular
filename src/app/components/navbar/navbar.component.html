@@ -1,0 +1,54 @@
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3 nav-colar">
+  <div class="container">
+    <i class="fa-solid fa-circle-play spin me-3 fs-5 rainbow-font"></i>
+    <a
+      class="navbar-brand fw-semibold fs-10 text-capitalize rainbow-font"
+      routerLink="/home"
+      >my project</a
+    >
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-lg-auto text-center">
+        <li class="nav-item line1 me-lg-3 fw-semibold">
+          <a
+            class="nav-link active nav-link-1 fs-7 text-capitalize  rainbow-font1"
+            routerLinkActive="rainbow-font2"
+            aria-current="page"
+            routerLink="/movies"
+            >movies</a
+          >
+        </li>
+        <li class="nav-item line1 me-lg-3 fw-semibold">
+          <a
+            class="nav-link active nav-link-1 fs-7 text-capitalize  rainbow-font1"
+            routerLinkActive="rainbow-font2"
+            aria-current="page"
+            routerLink="/product"
+            >products</a
+          >
+        </li>
+      </ul>
+      <form class="d-flex justify-content-center mt-3 mt-lg-0" role="search">
+        <input
+          class="form-cont me-2 rounded-3"
+          type="search"
+          placeholder="Search"
+          aria-label="Search"
+        />
+        <button class="btn btn-blue rounded-3" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
